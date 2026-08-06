@@ -1,0 +1,13 @@
+.header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+.tableCard { overflow: hidden; }
+.toolbar { padding: 16px; border-bottom: 1px solid var(--gray-100); display: flex; gap: 12px; flex-wrap: wrap; }
+.searchInput { max-width: 300px; }
+.filterSelect { max-width: 180px; }
+.tableWrap { overflow-x: auto; }
+.listingCell { display: flex; align-items: center; gap: 10px; }
+.thumb { flex-shrink: 0; width: 48px; height: 48px; border-radius: 6px; overflow: hidden; background: var(--gray-100); }
+.listingTitle { font-weight: 600; font-size: 13px; max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sellerPhone { font-size: 11px; color: var(--gray-400); margin-top: 2px; }
+.dateCell { white-space: nowrap; font-size: 12px; color: var(--gray-500); }
+.actions { display: flex; gap: 6px; flex-wrap: nowrap; }
+.loading, .empty { padding: 48px; text-align: center; color: var(--gray-400); }

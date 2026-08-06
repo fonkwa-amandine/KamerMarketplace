@@ -1,0 +1,93 @@
+.shell { display: flex; min-height: 100vh; }
+
+/* ── Sidebar ── */
+.sidebar {
+  width: 240px; flex-shrink: 0;
+  background: var(--sidebar-bg);
+  display: flex; flex-direction: column;
+  position: sticky; top: 0; height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebarLogo {
+  padding: 24px 20px 20px;
+  font-size: 20px; font-weight: 900;
+  color: var(--white);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  letter-spacing: -0.5px;
+}
+.logoAccent { color: var(--teal-400); margin-left: 2px; }
+
+.nav { flex: 1; padding: 16px 10px; display: flex; flex-direction: column; gap: 2px; }
+
+.navItem {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 12px; border-radius: var(--radius-sm);
+  font-size: 14px; font-weight: 500;
+  color: var(--sidebar-text); text-decoration: none;
+  transition: all 0.15s;
+}
+.navItem:hover { background: rgba(255,255,255,0.07); color: var(--white); }
+.navActive { background: var(--teal-600) !important; color: var(--white) !important; font-weight: 700; }
+.navIcon { font-size: 16px; width: 20px; text-align: center; }
+
+.sidebarFooter { padding: 16px; border-top: 1px solid rgba(255,255,255,0.08); }
+
+.sidebarUser { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.userAvatar {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--teal-500); color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700; flex-shrink: 0;
+}
+.userPhone { font-size: 13px; color: var(--white); font-weight: 600; }
+.userRole { font-size: 11px; color: var(--sidebar-text); }
+
+.logoutBtn {
+  width: 100%; background: rgba(255,255,255,0.07);
+  border: none; color: var(--sidebar-text);
+  padding: 9px; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 600;
+  transition: background 0.2s;
+}
+.logoutBtn:hover { background: rgba(220,38,38,0.3); color: #fca5a5; }
+
+/* ── Main ── */
+.main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+
+.topbar {
+  height: 56px; background: var(--white);
+  border-bottom: 1px solid var(--gray-200);
+  display: flex; align-items: center;
+  padding: 0 24px; gap: 16px;
+  position: sticky; top: 0; z-index: 10;
+}
+
+.hamburger {
+  display: none; flex-direction: column; gap: 4px;
+  background: none; border: none; padding: 4px;
+}
+.hamburger span { display: block; width: 20px; height: 2px; background: var(--gray-600); border-radius: 2px; }
+
+.topbarRight { margin-left: auto; }
+.topbarBadge { font-size: 12px; color: var(--gray-500); }
+
+.content { flex: 1; padding: 28px 24px; }
+
+.overlay {
+  display: none; position: fixed; inset: 0;
+  background: rgba(0,0,0,0.5); z-index: 49;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed; left: -260px; top: 0; z-index: 50;
+    width: 240px; height: 100vh;
+    transition: left 0.25s ease;
+  }
+  .sidebarOpen { left: 0; }
+  .hamburger { display: flex; }
+  .overlay { display: block; }
+  .content { padding: 20px 16px; }
+}

@@ -1,0 +1,327 @@
+.post-ad {
+  padding: 32px 20px 80px;
+  max-width: 720px;
+}
+
+.post-ad__header { margin-bottom: 28px; }
+
+/* Step indicator */
+.post-ad-steps {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-bottom: 36px;
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.post-ad-step {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-400);
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.post-ad-step--done {
+  color: var(--teal-500);
+  border-bottom-color: var(--teal-200);
+}
+
+.post-ad-step--active {
+  color: var(--teal-600);
+  font-weight: 700;
+  border-bottom-color: var(--teal-500);
+  background: var(--teal-50);
+}
+
+.post-ad-step__num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--gray-200);
+  color: var(--gray-500);
+  flex-shrink: 0;
+}
+
+.post-ad-step--done .post-ad-step__num {
+  background: var(--teal-100);
+  color: var(--teal-600);
+}
+
+.post-ad-step--active .post-ad-step__num {
+  background: var(--teal-500);
+  color: var(--white);
+}
+
+/* Panel */
+.post-ad-panel {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 20px;
+}
+
+.post-ad-panel h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: 20px;
+}
+
+.post-ad-panel__hint {
+  font-size: 13px;
+  color: var(--gray-500);
+  margin-top: -14px;
+  margin-bottom: 20px;
+}
+
+/* Category grid */
+.post-ad-categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.post-ad-cat-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 14px 8px;
+  background: var(--gray-50);
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-700);
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.post-ad-cat-btn span:first-child { font-size: 24px; }
+
+.post-ad-cat-btn:hover {
+  border-color: var(--teal-400);
+  background: var(--teal-50);
+  color: var(--teal-700);
+}
+
+.post-ad-cat-btn--active {
+  border-color: var(--teal-500);
+  background: var(--teal-50);
+  color: var(--teal-700);
+  font-weight: 700;
+}
+
+/* Form fields */
+.form-field {
+  margin-bottom: 18px;
+}
+
+.form-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 6px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--gray-800);
+  background: var(--white);
+  outline: none;
+  transition: border-color 0.2s;
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: var(--teal-400);
+  box-shadow: 0 0 0 3px rgba(0,128,128,0.08);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.field-error {
+  font-size: 12px;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.field-count {
+  font-size: 11px;
+  color: var(--gray-400);
+  margin-left: auto;
+}
+
+/* Photo upload */
+.photo-upload-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 36px 20px;
+  border: 2px dashed var(--teal-300);
+  border-radius: var(--radius-md);
+  background: var(--teal-50);
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.photo-upload-zone:hover {
+  border-color: var(--teal-500);
+  background: var(--teal-100);
+}
+
+.photo-upload-zone__icon { font-size: 36px; }
+.photo-upload-zone__text { font-size: 15px; font-weight: 600; color: var(--teal-600); }
+.photo-upload-zone__sub { font-size: 12px; color: var(--gray-500); }
+
+.photo-previews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.photo-preview {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 2px solid var(--gray-200);
+}
+
+.photo-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-preview__main {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,128,128,0.7);
+  color: var(--white);
+  font-size: 10px;
+  font-weight: 700;
+  text-align: center;
+  padding: 3px;
+}
+
+.photo-preview__remove {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.6);
+  color: var(--white);
+  border: none;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Summary */
+.post-ad-summary {
+  background: var(--gray-50);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.post-ad-summary h3 {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gray-500);
+  margin-bottom: 12px;
+}
+
+.post-ad-summary__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.post-ad-summary__row:last-child { border-bottom: none; }
+.post-ad-summary__row span { color: var(--gray-500); }
+.post-ad-summary__row strong { color: var(--gray-800); text-align: right; max-width: 55%; }
+
+/* Navigation */
+.post-ad-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-ad-submit { padding: 12px 32px; font-size: 15px; }
+
+/* Success */
+.post-ad-success {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.post-ad-success__icon { font-size: 72px; margin-bottom: 20px; }
+.post-ad-success h2 { font-size: 26px; font-weight: 800; color: var(--gray-800); margin-bottom: 12px; }
+.post-ad-success p { font-size: 15px; color: var(--gray-500); margin-bottom: 32px; }
+
+.post-ad-success__actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .post-ad-categories { grid-template-columns: repeat(2, 1fr); }
+  .form-row { grid-template-columns: 1fr; }
+  .post-ad-step__label { display: none; }
+}

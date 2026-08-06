@@ -1,0 +1,10 @@
+.header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+.tableCard { overflow: hidden; }
+.toolbar { padding: 16px; border-bottom: 1px solid var(--gray-100); }
+.searchInput { max-width: 360px; }
+.tableWrap { overflow-x: auto; }
+.userCell { display: flex; align-items: center; gap: 10px; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--teal-500); color: var(--white); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0; }
+.actionBtn { padding: 5px 12px; font-size: 12px; }
+.loading { padding: 48px; text-align: center; color: var(--gray-400); }
+.empty { padding: 40px; text-align: center; color: var(--gray-400); }
